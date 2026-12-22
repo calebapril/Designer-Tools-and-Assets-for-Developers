@@ -592,6 +592,7 @@
 | [MockupBro](https://mockupbro.com/)| Create product mockups with online mockup generator! Just choose a mockup, upload your design and download your image without a watermark. |
 | [Animockup](https://animockup.com/)| Create animated mockups in the browser 🔥. |
 | [Pika](https://pika.style)| Instantly create browser mockups and beautiful images for marketing, blog post and more |
+| [Swoopshot](https://swoopshot.app/) | Create animated 3D device mockups, product videos and static mockup images in your browser (Free & Premium) |
 
 <div align="right">
     <b><a href="#table-of-contents">↥ Back To Top</a></b>
